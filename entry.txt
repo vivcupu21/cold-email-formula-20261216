@@ -1,0 +1,18 @@
+SUBJECT (pick 1):
+1. {{FirstName}}, quick idea for {{Company}}
+2. {{Pain}} at {{Company}}?
+3. Saw {{Trigger}} - worth a look?
+4. {{Result}} without {{CostlyWorkaround}}
+
+EMAIL:
+Hi {{FirstName}},
+Saw {{Company}} {{trigger: hiring / launch / new site}} - teams at that stage usually hit {{pain}} when {{situation}}.
+We help {{similar teams}} get {{measurable result}} by {{product in 6 words}}, without {{main effort/objection}}. {{PeerCompany}} {{proof: cut X by Y%}} in {{timeframe}}.
+Open to a 12-min look Thu 10:00 or Fri 14:00? Reply 1 or 2 and I'll send the invite - if it's not a fit, I'll say so.
+- {{Name}}, {{Role}}
+
+FOLLOW-UP (day 3, same thread):
+{{FirstName}} - floating this up. If {{pain}} isn't a priority, reply "later" and I'll close the loop. If it is, reply 1 (Thu 10:00) or 2 (Fri 14:00)?
+- {{Name}}
+
+Fill trigger/pain/result from the prospect's world, not your pitch deck. One idea, one ask, no attachments.
